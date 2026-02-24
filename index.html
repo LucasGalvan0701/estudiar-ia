@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu compañero de estudio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="container">
+        <!-- Sección de subida -->
+        <section id="upload-section" class="upload-section">
+            <h1 class="main-title">Tu compañero de estudio</h1>
+            <p class="subtitle">Sube un tema. Entiéndelo desde cero.</p>
+            
+            <div class="upload-container">
+                <input type="file" id="file-input" accept=".txt,.pdf" style="display: none;">
+                <div class="upload-box" id="upload-box">
+                    <div class="upload-icon">📁</div>
+                    <p>Selecciona un archivo</p>
+                    <small>Archivos .txt y .pdf</small>
+                </div>
+            </div>
+            
+            <div id="file-info" class="file-info" style="display: none;">
+                <span id="file-name"></span>
+            </div>
+            
+            <button id="start-study" class="primary-btn" style="display: none;">Empezar a estudiar</button>
+        </section>
+
+        <!-- Sección de estudio/chat -->
+        <section id="study-section" class="study-section" style="display: none;">
+            <div class="top-actions-container">
+                <button id="reset-btn" class="reset-btn">← Aprender otra cosa</button>
+                <button id="feedback-btn" class="feedback-btn">Reportar error o mejora 💬</button>
+            </div>
+            <h2 id="guide-title" class="guide-title"></h2>
+            
+            <div class="chat-container">
+                <div id="chat-messages" class="chat-messages"></div>
+                
+                <div class="chat-input-container">
+                    <textarea id="chat-input" placeholder="Escribe tu pregunta aquí..." rows="1"></textarea>
+                    <button id="mic-btn" class="mic-btn" title="Activar dictado de voz">🎙️</button>
+                    <button id="send-btn" class="send-btn">Enviar</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    </div>
+
+    <!-- PDF.js local para procesar PDFs -->
+    <script src="pdf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
